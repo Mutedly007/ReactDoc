@@ -1,0 +1,37 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What is the capital of France ?",
+      "options": [
+        "Lyon",
+        "Marseille",
+        "Paris"
+      ],
+      "correctAnswer": 2,
+      "subject": "Geography"
+    },
+    {
+      "id": "2",
+      "question": "What is the result of 3 x 4 ?",
+      "options": [
+        "7",
+        "12",
+        "9"
+      ],
+      "correctAnswer": 1,
+      "subject": "Mathematics"
+    },
+    {
+      "question": "Who is the man here?",
+      "options": [
+        "aziz",
+        "abderrahemn",
+        "monji"
+      ],
+      "correctAnswer": 0,
+      "subject": "Geography",
+      "id": "sTXbsuL"
+    }
+  ]
+}
